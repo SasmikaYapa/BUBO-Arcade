@@ -12,8 +12,8 @@
 ![Platform](https://img.shields.io/badge/Platform-Web%20%26%20PWA-0984E3?style=for-the-badge)
 ![Status](https://img.shields.io/badge/Status-Live-success?style=for-the-badge)
 
-[🎮 Play Online](https://sasmikayapa.github.io/bubo/) •
-[📱 Install App](https://sasmikayapa.github.io/bubo/#install) •
+[🎮 Play Online](https://sasmikayapa.github.io/BUBO-Arcade/) •
+[📱 Install App](https://sasmikayapa.github.io/BUBO-Arcade/#install) •
 [👨‍💻 Developer](https://github.com/SasmikaYapa)
 
 </div>
@@ -116,7 +116,7 @@ web browsers.
 | 💻 Windows | Chrome or Edge → Install App |
 | 🖥️ macOS | Chrome → Install App |
 
-[**📥 View Installation Guide**](https://sasmikayapa.github.io/bubo/#install)
+[**📥 View Installation Guide**](https://sasmikayapa.github.io/BUBO-Arcade/#install)
 
 ## 🔐 Privacy
 
@@ -164,6 +164,6 @@ Designed and developed in Sri Lanka 🇱🇰
 
 **If you enjoy BUBO Arcade, give this repository a ⭐**
 
-[🎮 Start Playing](https://sasmikayapa.github.io/bubo/)
+[🎮 Start Playing](https://sasmikayapa.github.io/BUBO-Arcade/)
 
 </div>

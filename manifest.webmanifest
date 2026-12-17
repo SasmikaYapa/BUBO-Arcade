@@ -1,0 +1,15 @@
+{
+  "name": "BUBO Arcade – Teach My Robot",
+  "short_name": "BUBO Arcade",
+  "description": "Play 15 shop challenges in sorting, maths and operations.",
+  "start_url": "./",
+  "scope": "./",
+  "id": "./",
+  "display": "standalone",
+  "background_color": "#bceaff",
+  "theme_color": "#4937ad",
+  "icons": [
+    {"src":"icon-192.png","type":"image/png","sizes":"192x192"},
+    {"src":"icon-512.png","type":"image/png","sizes":"512x512"}
+  ]
+}
